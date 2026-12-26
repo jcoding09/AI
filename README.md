@@ -11,4 +11,4 @@
 7. [Complete AI Engineering Roadmap 1 to 10](https://jcoding09.github.io/AI/roadmap/Complete_AI_Engineering_Roadmap_1_to_10.html)
 8. [Reddit AI Engineering & LLMOps Portfolio - Python & DevOps](https://jcoding09.github.io/AI/roadmap/ai-reddit-engineering-llmops-roadmap.html)
 9. [Platform Engineering Roadmap](https://jcoding09.github.io/AI/roadmap/platform-engineering-roadmap.html)
-10.[Harness Claude AI and Platform Engineering Gaps](https://jcoding09.github.io/AI/roadmap/agentic-harness-devops-bridge.html) 
+10. [Harness Claude AI and Platform Engineering Gaps - Lex video with Claude inventor](https://jcoding09.github.io/AI/roadmap/agentic-harness-devops-bridge.html) 
